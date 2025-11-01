@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nana's Spa</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Nana's<span>Spa</span></div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="menuToggle">&#9776;</div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Relax. Refresh. Rejuvenate.</h1>
+            <p>Discover peace and balance at Nana's Spa.</p>
+            <a href="#services" class="btn">Explore Services</a>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="services">
+        <h2>Our Services</h2>
+        <div class="service-container">
+            <div class="service-box">
+                <img src="/image/istockphoto-451279925-612x612.jpg" alt="Massage" />
+                <h3>Massage Therapy</h3>
+                <p>Relieve stress and improve circulation with our professional massages.</p>
+            </div>
+            <div class="service-box">
+                <img src="/image/massage.webp" alt="Facial" />
+                <h3>Facials</h3>
+                <p>Refresh your skin with natural, rejuvenating facial treatments.</p>
+            </div>
+            <div class="service-box">
+                <img src="/image/istockphoto-1325095289-612x612.jpg" alt="Spa" />
+                <h3>Aromatherapy</h3>
+                <p>Experience the healing power of essential oils and relaxation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about">
+        <h2>About Us</h2>
+        <p>At Nana's Spa, we believe in nurturing the body and calming the mind. Our professional therapists and tranquil environment ensure you leave feeling refreshed and renewed.</p>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required />
+            <input type="email" placeholder="Your Email" required />
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+        <p id="statusMessage" style="display: none; color: green;"></p>
+    </section>
+    
+
+    <footer>
+        <p>© 2025 Nana'<section></section> Spa. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
